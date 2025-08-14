@@ -1,0 +1,109 @@
+#auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: rgb(10, 30, 70);
+}
+
+#signin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 300px;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(237, 39, 136, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+#signin-form h2 {
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: #fdf2f8;
+}
+
+#signin-form #username-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+#signin-form input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 2px solid #ed2788;
+  border-radius: 6px;
+  background-color: #1e1e2f;
+  color: #fdf2f8;
+}
+
+#signin-form input::placeholder {
+  color: #b487a7;
+}
+
+#signin-form input:focus {
+  outline: none;
+  box-shadow: 0 0 5px #ed2788;
+  border-color: #ed2788;
+}
+
+#signin-form label {
+  text-align: left;
+  color: #fdf2f8;
+}
+
+#password-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#password-wrapper label {
+  margin: 0;
+}
+
+#forgot-link {
+  font-size: 0.85rem;
+  color: #ff69b4;
+  text-decoration: none;
+}
+
+#forgot-link:hover {
+  text-decoration: underline;
+}
+
+#signin-form button[type="submit"] {
+  width: 300px;
+  height: 38px;
+  background-color: #ed2788;
+  color: white;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+#signin-form button[type="submit"]:hover {
+  background-color: #c50766;
+}
+
+#switch-auth {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #fdf2f8;
+}
+
+#switch-to-signup {
+  background: none;
+  border: none;
+  color: #ff69b4;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+#switch-to-signup:hover {
+  text-decoration: underline;
+}
